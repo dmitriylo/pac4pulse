@@ -21,7 +21,7 @@ function FindProxyForURL(url, host) {
         shExpMatch(host, "*.intercomcdn.com") ||
         shExpMatch(host, "*.ct.sendgrid.net")
     ) {
-        return "PROXY 103.118.211.57:20915";
+        return "PROXY 94.159.99.17:20915";
     }
 
     return "DIRECT";
