@@ -1,6 +1,8 @@
 function FindProxyForURL(url, host) {
     if (
         // Vithoulkas Compass
+        host == "vithoulkascompass.com" ||
+        host == "www.vithoulkascompass.com" ||
         host == "vc.vithoulkascompass.com" ||
 
         // Telegram
